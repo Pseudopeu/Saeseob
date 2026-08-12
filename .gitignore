@@ -1,0 +1,17 @@
+# Ignore Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Ignore VS Code workspace settings
+.vscode/
+
+# Ignore database files
+*.db
+*.sqlite3
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
