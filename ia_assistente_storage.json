@@ -1,0 +1,38 @@
+{
+  "notas": [],
+  "lembretes": [],
+  "historico": [
+    {
+      "horario": "2026-08-08T15:02:57",
+      "comando": "5"
+    },
+    {
+      "horario": "2026-08-08T15:04:32",
+      "comando": "2"
+    },
+    {
+      "horario": "2026-08-08T15:04:47",
+      "comando": "7"
+    },
+    {
+      "horario": "2026-08-08T15:04:58",
+      "comando": "1"
+    },
+    {
+      "horario": "2026-08-08T15:05:51",
+      "comando": "C:\\Users\\pedro\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe \"c:/Users/pedro/My project (2)/Assets/Scripts/phyton\""
+    },
+    {
+      "horario": "2026-08-08T15:06:38",
+      "comando": "C:\\Users\\pedro\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe \"c:/Users/pedro/My project (2)/Assets/Scripts/phyton\""
+    },
+    {
+      "horario": "2026-08-08T15:06:51",
+      "comando": "C:\\Users\\pedro\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe \"c:/Users/pedro/My project (2)/Assets/Scripts/phyton\""
+    },
+    {
+      "horario": "2026-08-08T15:07:00",
+      "comando": "C:\\Users\\pedro\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe \"c:/Users/pedro/My project (2)/Assets/Scripts/phyton\""
+    }
+  ]
+}

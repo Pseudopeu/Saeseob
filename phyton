@@ -1,0 +1,26 @@
+#Calculadora ATTEMPT 3
+while True:
+    A = float(input("Primeiro Número:").replace(",", "."))
+    B = float(input("Segundo Número:").replace(",", "."))
+
+    operacao = input("escolha a operaçao (+, -, *, /):")
+
+    if operacao == "+":
+        resultado = A + B
+        print("O resultado da soma é", resultado)
+    elif operacao == "-":
+        resultado = A - B
+        print("O resultado da subtração é", resultado)
+    elif operacao == "*":
+        resultado = A * B
+        print("O resultado da multiplicação é", resultado)
+    elif operacao == "/":
+        if float(B) != 0:
+            resultado = A / B
+            print("O resultado da divisão é:", resultado)
+        else:
+            print("Não é possivel dividir por zero, reformule a operação")
+
+    sair = input("deseja sair da calculadora? (s/n):")
+    if sair.lower() == "s":
+        break
